@@ -1,0 +1,5 @@
+U+047B
+
+'CYRILLIC SMALL LETTER ROUND OMEGA' (U+047B)
+
+wikipedia!
