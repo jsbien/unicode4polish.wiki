@@ -1,6 +1,11 @@
 Welcome to the unicode4polish wiki!
 
-This is work in progress! 
+An attempt to document the characters needed for (old) Polish texts.
+
+The primary idea was to use the form of wiki, but it appeared
+cumbersome and is not continued. 
+
+The work can be resumed in some feature, perhaps using different tools.
 
 `'LATIN CAPITAL LETTER O WITH STROKE' (U+00D8) <codes/U+00D8_LATIN_CAPITAL_LETTER_O_WITH_STROKE>`_
 
