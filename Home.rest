@@ -1,6 +1,6 @@
 Welcome to the unicode4polish wiki!
 
-This is work in progress! See also https://bitbucket.org/jsbien/parkosz-font/downloads/Parkosz1907draft.pdf.
+This is work in progress! 
 
 `'LATIN CAPITAL LETTER O WITH STROKE' (U+00D8) <codes/U+00D8_LATIN_CAPITAL_LETTER_O_WITH_STROKE>`_
 
